@@ -1,0 +1,15 @@
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\bin\Debug\net9.0\01_loops.exe
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\bin\Debug\net9.0\01_loops.deps.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\bin\Debug\net9.0\01_loops.runtimeconfig.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\bin\Debug\net9.0\01_loops.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\bin\Debug\net9.0\01_loops.pdb
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.AssemblyInfoInputs.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.AssemblyInfo.cs
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.csproj.CoreCompileInputs.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.sourcelink.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\refint\01_loops.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.pdb
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\01_loops.genruntimeconfig.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\06_loops\01_loops\obj\Debug\net9.0\ref\01_loops.dll

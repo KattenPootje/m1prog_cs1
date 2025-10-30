@@ -1,0 +1,15 @@
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\bin\Debug\net8.0\04_var.exe
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\bin\Debug\net8.0\04_var.deps.json
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\bin\Debug\net8.0\04_var.runtimeconfig.json
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\bin\Debug\net8.0\04_var.dll
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\bin\Debug\net8.0\04_var.pdb
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.GeneratedMSBuildEditorConfig.editorconfig
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.AssemblyInfoInputs.cache
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.AssemblyInfo.cs
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.csproj.CoreCompileInputs.cache
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.sourcelink.json
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.dll
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\refint\04_var.dll
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.pdb
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\04_var.genruntimeconfig.cache
+C:\visual studio bs\Alles\M1Prog_cs1\04_var\obj\Debug\net8.0\ref\04_var.dll

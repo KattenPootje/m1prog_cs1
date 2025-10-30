@@ -1,0 +1,15 @@
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.AssemblyInfoInputs.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.AssemblyInfo.cs
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.csproj.CoreCompileInputs.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.sourcelink.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\bin\Debug\net9.0\forfunc.exe
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\bin\Debug\net9.0\forfunc.deps.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\bin\Debug\net9.0\forfunc.runtimeconfig.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\bin\Debug\net9.0\forfunc.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\bin\Debug\net9.0\forfunc.pdb
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\refint\forfunc.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.pdb
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\forfunc.genruntimeconfig.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\forfunc\obj\Debug\net9.0\ref\forfunc.dll
