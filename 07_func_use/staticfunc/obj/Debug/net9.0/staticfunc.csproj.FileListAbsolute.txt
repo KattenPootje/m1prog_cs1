@@ -1,0 +1,15 @@
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\bin\Debug\net9.0\staticfunc.exe
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\bin\Debug\net9.0\staticfunc.deps.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\bin\Debug\net9.0\staticfunc.runtimeconfig.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\bin\Debug\net9.0\staticfunc.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\bin\Debug\net9.0\staticfunc.pdb
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.AssemblyInfoInputs.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.AssemblyInfo.cs
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.csproj.CoreCompileInputs.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.sourcelink.json
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\refint\staticfunc.dll
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.pdb
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\staticfunc.genruntimeconfig.cache
+C:\Users\ilyas\OneDrive\Documenten\school\programmeren\m1prog_cs1\07_func_use\staticfunc\obj\Debug\net9.0\ref\staticfunc.dll
